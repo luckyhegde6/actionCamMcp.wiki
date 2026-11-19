@@ -22,7 +22,7 @@ Choose a safe, accessible subject: a desk setup, a garden plant, a street scene 
 Record each shot for roughly 8–12 seconds. These are practice lengths, not mandatory editing durations.
 
 | Shot | What to record | Purpose |
-|---|---|---|
+| --- | --- | --- |
 | 1. Establishing | A wide view of the location | Shows where we are |
 | 2. Detail | A close view of an interesting object | Gives visual information |
 | 3. Movement | A slow pan or controlled move | Adds visual energy |
@@ -31,9 +31,37 @@ Record each shot for roughly 8–12 seconds. These are practice lengths, not man
 | 6. Closing | A final wide or meaningful detail | Gives the sequence an ending |
 
 ![DJI Lifestyle Inspiration](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-lifestyle.jpg)
-*Official DJI lifestyle inspiration image — not a literal example of each of the six shots.*
+*Illustrative reference — not a literal example of each of the six shots.*
 
-![Six-shot practice sequence](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/first-video-shot-sequence.svg)
+### Shot 1 — Establishing
+
+![Shot 01 — Establishing](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-01-establishing.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+### Shot 2 — Detail
+
+![Shot 02 — Detail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-02-detail.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+### Shot 3 — Walking / Movement
+
+![Shot 03 — Walking Movement](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-03-walking-movement.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+### Shot 4 — Electronics / Activity
+
+![Shot 04 — Electronics Activity](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-04-electronics-activity.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+### Shot 5 — POV / Trail
+
+![Shot 05 — POV Trail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-05-pov-trail.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+### Shot 6 — Closing / Sunset
+
+![Shot 06 — Closing Sunset](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-06-closing-sunset.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 ## Practice plan
 
@@ -51,24 +79,25 @@ Record 10 seconds of natural ambience. Listen for wind, traffic, fans, voices, a
 
 ## Common beginner mistakes
 
-- Recording every shot for too long.
-- Panning quickly to show everything.
-- Cutting off the subject's movement by stopping too early.
-- Pointing the camera into bright windows and losing detail elsewhere.
-- Ignoring wind noise.
-- Changing resolution or colour mode between clips unintentionally.
-- Moving the camera when a static shot would communicate the scene better.
+* Recording every shot for too long.
+* Panning quickly to show everything.
+* Cutting off the subject's movement by stopping too early.
+* Pointing the camera into bright windows and losing detail elsewhere.
+* Ignoring wind noise.
+* Changing resolution or colour mode between clips unintentionally.
+* Moving the camera when a static shot would communicate the scene better.
 
 ## Review checklist
 
 Watch the clips on a computer and score each from 1–5:
-- Is the subject easy to understand?
-- Is the framing intentional?
-- Is the camera movement controlled?
-- Is the exposure acceptable?
-- Is the horizon level where it should be?
-- Is the audio clear enough?
-- Does the shot add something to the story?
+
+* Is the subject easy to understand?
+* Is the framing intentional?
+* Is the camera movement controlled?
+* Is the exposure acceptable?
+* Is the horizon level where it should be?
+* Is the audio clear enough?
+* Does the shot add something to the story?
 
 Choose the weakest two clips and record them again. This review loop is more useful than immediately buying accessories.
 
