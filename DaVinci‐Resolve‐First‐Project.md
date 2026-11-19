@@ -2,6 +2,8 @@
 
 This first editing session is designed for DaVinci Resolve Studio 21.2 on Windows 11 with 16 GB RAM and a GTX 1650 4 GB GPU.
 
+![DaVinci Resolve First Project — Official product-page visual, not a screenshot of installed Resolve](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/davinci-resolve-edit-page.jpg)
+
 ## 1. Prepare the project folder
 
 Copy your original camera files into a project folder before editing. Keep the camera originals unchanged.
