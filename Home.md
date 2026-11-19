@@ -3,7 +3,6 @@
 Welcome to the **IlluMen_Dev Video Production Lab** companion documentation. This guide takes you from preparing your microSD card to recording a short sequence and importing it into DaVinci Resolve.
 
 ## What You'll Learn
-
 1. [Getting Started](Getting-Started)
 2. [Memory Card and Recording Workflow](Memory-Card-and-Recording-Workflow)
 3. [DJI Action 4 Camera Configuration](DJI-Action-4-Camera-Configuration)
@@ -30,10 +29,11 @@ Welcome to the **IlluMen_Dev Video Production Lab** companion documentation. Thi
 
 Prepare → Configure → Record short clips → Review → Copy and verify → Edit → Export → Review.
 
+![DJI Osmo Action 4 Product Photo](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-product.jpg)
+
 ![First video shot sequence](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/first-video-shot-sequence.svg)
 
 ## Important beginner rules
-
 - Start with 1080p/25 fps and Normal colour. Learn exposure and composition before moving to D-Log M.
 - Do not apply a D-Log M conversion LUT to footage recorded in Normal colour.
 - Keep original camera files unchanged. Edit from a working copy when practical.
@@ -41,7 +41,6 @@ Prepare → Configure → Record short clips → Review → Copy and verify → 
 - The exact SanDisk model is not confirmed as DJI-listed unless its model number appears on DJI's current recommended list. A successful recording test is essential.
 
 ## Official references
-
 - [DJI Osmo Action 4 specifications and recommended microSD cards](https://www.dji.com/osmo-action-4/specs)
 - [DJI beginner's guide: basic operations and storage](https://support.dji.com/help/content?customId=01700008145&lang=en&paperDocType=ARTICLE&re=GB&spaceId=17)
 - [Blackmagic Design DaVinci Resolve 21.1 Reference Manual](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf)
