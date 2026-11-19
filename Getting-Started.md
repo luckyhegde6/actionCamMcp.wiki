@@ -3,7 +3,6 @@
 Welcome to the **IlluMen_Dev Video Production Lab**. This guide takes you from preparing your microSD card to recording a short sequence and importing it into DaVinci Resolve.
 
 ## Your starting setup
-
 | Item | Current setup |
 |---|---|
 | Camera | DJI Osmo Action 4 |
@@ -18,7 +17,6 @@ Welcome to the **IlluMen_Dev Video Production Lab**. This guide takes you from p
 | Lighting environment | India, 50 Hz mains |
 
 ## Learning path
-
 1. [Memory Card and Recording Workflow](Memory-Card-and-Recording-Workflow)
 2. [DJI Action 4 Camera Configuration](DJI-4-Camera-Configuration)
 3. [Handheld Shooting Exercise](Handheld-Shooting-Exercise)
@@ -27,14 +25,13 @@ Welcome to the **IlluMen_Dev Video Production Lab**. This guide takes you from p
 6. [DaVinci Resolve — Beginner Setup and Basics](DaVinci-Resolve)
 
 ## First-video workflow
-
 Prepare → Configure → Record short clips → Review → Copy and verify → Edit → Export → Review.
 
 ![DJI Osmo Action 4 Product Photo](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-product.jpg)
-
 ![First video shot sequence](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/first-video-shot-sequence.svg)
 
 ## Your first six-shot mini-story
+Illustration: the supplied six-shot diagram is pending upload to the Wiki; the shot sequence and exercise below are available now.
 
 A six-shot sequence tells a complete micro-story using six distinct camera perspectives. Practice each shot type individually, then chain them together in order.
 
@@ -52,7 +49,6 @@ The six-shot illustration is supplied as a separate project asset and will be em
 > **Tip:** Shoot all six shots in a single continuous recording pass, then split them in post. This makes it easier to maintain consistent lighting and exposure across the sequence.
 
 ## Important beginner rules
-
 - Start with 1080p/25 fps and Normal colour. Learn exposure and composition before moving to D-Log M.
 - Do not apply a D-Log M conversion LUT to footage recorded in Normal colour.
 - Keep original camera files unchanged. Edit from a working copy when practical.
@@ -60,7 +56,6 @@ The six-shot illustration is supplied as a separate project asset and will be em
 - Treat the exact SanDisk model as not yet DJI-validated unless its model number appears on DJI's current recommended list. A successful recording test is still essential.
 
 ## Official references
-
 - [DJI Osmo Action 4 specifications and recommended microSD cards](https://www.dji.com/osmo-action-4/specs)
 - [DJI beginner's guide: basic operations and storage](https://support.dji.com/help/content?customId=01700008145&lang=en&paperDocType=ARTICLE&re=GB&spaceId=17)
 - [Blackmagic Design DaVinci Resolve 21.1 Reference Manual](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf)
