@@ -5,7 +5,7 @@ Welcome to Phase 1 of the IlluMen_Dev Video Production Lab. This phase teaches r
 ## Your equipment and starting point
 
 | Item | Your setup |
-|---|---|
+| --- | --- |
 | Camera | DJI Osmo Action 4, firmware updated |
 | Card | SanDisk Extreme 128 GB, V30 |
 | Mount | Handheld |
@@ -17,12 +17,13 @@ Welcome to Phase 1 of the IlluMen_Dev Video Production Lab. This phase teaches r
 
 ## 1. Beginner camera configuration
 
-![Everyday 1080p camera profile](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/camera-configuration-overview.svg)
+![DJI Action 4 Product](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-product.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Start with this everyday profile for mixed indoor/outdoor handheld recording:
 
 | Setting | Starting value |
-|---|---|
+| --- | --- |
 | Mode | Video |
 | Aspect ratio | 16:9 |
 | Resolution | 1080p |
@@ -43,27 +44,36 @@ India commonly uses 50 Hz mains power. 25 fps is a practical starting frame rate
 
 ## 2. Colour profile — Normal vs D-Log M
 
-![Normal colour compared with D-Log M](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/colour-profiles-normal-vs-dlogm.svg)
+![DJI Action 4 Resolution and FPS Screen](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-resolution-fps-screen.jpg)
+*Illustrative reference — camera UI screenshots may vary by firmware; do not present as official DJI.*
 
-- **Normal:** ready-to-view colour and contrast; best for learning and simple editing.
-- **D-Log M:** a flatter 10-bit capture profile intended for post-production colour management.
-- Start with Normal. Do not apply a D-Log M-to-Rec.709 conversion LUT to Normal footage. They are different capture profiles.
+![DJI Action 4 PRO Mode Screen](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-pro-mode-screen.jpg)
+*Illustrative reference — camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+* **Normal:** ready-to-view colour and contrast; best for learning and simple editing.
+* **D-Log M:** a flatter 10-bit capture profile intended for post-production colour management.
+* Start with Normal. Do not apply a D-Log M-to-Rec.709 conversion LUT to Normal footage. They are different capture profiles.
 
 We will move to D-Log M only after you understand exposure, white balance, scopes, colour spaces, and CST workflows.
 
 ## 3. Stabilization
 
-![Action 4 stabilization choices](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/stabilization-modes.svg)
+![DJI Action 4 Exposure and White Balance Screen](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-exposure-wb-screen.jpg)
+*Illustrative reference — camera UI screenshots may vary by firmware; do not present as official DJI.*
 
-- **RockSteady 3.0:** use as the everyday handheld baseline.
-- **RockSteady 3.0+:** compare when you need stronger stabilization; check the additional crop and detail.
-- **HorizonBalancing / HorizonSteady:** use when a level horizon is more important than maximum framing flexibility. Availability depends on resolution and frame rate; stronger horizon correction can crop the image.
+![DJI Camera Feature](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-camera-feature.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+![DJI Camera Feature Detail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-camera-feature-detail.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+* **RockSteady 3.0:** use as the everyday handheld baseline.
+* **RockSteady 3.0+:** compare when you need stronger stabilization; check the additional crop and detail.
+* **HorizonBalancing / HorizonSteady:** use when a level horizon is more important than maximum framing flexibility. Availability depends on resolution and frame rate; stronger horizon correction can crop the image.
 
 Stabilization cannot fix abrupt wrist turns or careless walking. Your body technique still matters.
 
 ## 4. Handheld shooting technique
-
-![Handheld shooting technique](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/handheld-shooting-technique.svg)
 
 1. Hold the camera securely with both hands when practical.
 2. Keep elbows close to your body.
@@ -74,10 +84,8 @@ Stabilization cannot fix abrupt wrist turns or careless walking. Your body techn
 
 ## 5. Indoor and outdoor shooting
 
-![Indoor and outdoor shooting](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/indoor-outdoor-shooting.svg)
-
 | Environment | Beginner approach |
-|---|---|
+| --- | --- |
 | Bright daylight | Auto exposure; watch bright skies and highlights |
 | Garden / nature | RockSteady; hold static detail shots |
 | Indoor LED lighting | 25 fps starting point; test for flicker |
@@ -87,17 +95,13 @@ Stabilization cannot fix abrupt wrist turns or careless walking. Your body techn
 
 ## 6. Built-in microphone audio
 
-![Built-in microphone audio tips](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/built-in-audio-capture.svg)
-
-- Keep the camera close enough to the speaker.
-- Do not cover the microphone openings with fingers or accessories.
-- In wind, turn away from the airflow and test wind-noise reduction.
-- Record 10 seconds of room tone and outdoor ambience.
-- Listen with headphones before an important shoot.
+* Keep the camera close enough to the speaker.
+* Do not cover the microphone openings with fingers or accessories.
+* In wind, turn away from the airflow and test wind-noise reduction.
+* Record 10 seconds of room tone and outdoor ambience.
+* Listen with headphones before an important shoot.
 
 ## 7. SanDisk Extreme 128 GB V30 card workflow
-
-![Memory card recording workflow](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/memory-card-recording-workflow.svg)
 
 Your V30 speed class is a sensible starting point, but the exact SanDisk Extreme 128 GB SKU is not confirmed as a DJI-listed model solely from the V30 marking. Check the U3 mark and exact model number against DJI's current recommended list.
 
@@ -113,43 +117,47 @@ A V30 marking does not prove card authenticity or health. If recording errors oc
 
 ## 8. First practical exercise — Your first mini-film
 
-![Six-shot beginner mini-story](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/first-video-shot-sequence.svg)
-
 Create a 30–60 second video called **A Day Through My Lens**. Capture each shot for about 8–12 seconds, then trim it during editing.
 
 ### Shot 1 — Establishing
 
-![Establishing shot example](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-01-establishing.svg)
+![Shot 01 — Establishing](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-01-establishing.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Record a wide, static view that tells the viewer where the scene takes place. Keep the horizon level.
 
 ### Shot 2 — Detail
 
-![Detail shot example](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-02-detail.svg)
+![Shot 02 — Detail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-02-detail.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Record a plant, object, tool, or texture. The Action 4 has a minimum focus distance; keep the subject far enough away for it to remain sharp (approximately 0.4 m).
 
 ### Shot 3 — Movement
 
-![Controlled movement example](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-03-movement.svg)
+![Shot 03 — Walking Movement](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-03-walking-movement.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Make one slow pan or deliberate camera move. Take several seconds, and avoid quick wrist turns.
 
 ### Shot 4 — Action
 
-![Action shot example](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-04-action.svg)
+![Shot 04 — Electronics Activity](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-04-electronics-activity.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Show an activity: hands working on a computer, assembling something, preparing food, or another simple task.
 
 ### Shot 5 — Point of view
 
-![POV shot example](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-05-pov.svg)
+![Shot 05 — POV Trail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-05-pov-trail.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Show what you see from a natural eye-level or chest-level perspective. Keep the camera movement controlled.
 
 ### Shot 6 — Closing
 
-![Closing shot example](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-06-closing.svg)
+![Shot 06 — Closing Sunset](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-06-closing-sunset.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Finish with a calm wide shot or meaningful detail. Hold it still for a few seconds.
 
@@ -158,8 +166,6 @@ Finish with a calm wide shot or meaningful detail. Hold it still for a few secon
 Record a short introduction, 10 seconds of indoor ambience, and 10 seconds of outdoor ambience. Listen back and note wind, fan, traffic, handling noise, and speech clarity.
 
 ## 9. Copy footage and make your first Resolve project
-
-![First DaVinci Resolve edit workflow](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/resolve-first-project-workflow.svg)
 
 1. Copy camera originals to a clearly named Windows project folder; do not edit from the only copy on the card.
 2. Create a Resolve project named `Action4_Learning_01`.
@@ -173,13 +179,13 @@ For your GTX 1650 4 GB and 16 GB RAM, use Timeline Proxy Resolution at Half or Q
 
 ## 10. Phase 1 completion checklist
 
-- [ ] Confirm card markings and run a test recording.
-- [ ] Configure 1080p / 25 fps / Normal / RockSteady.
-- [ ] Record all six shot types.
-- [ ] Capture speech and ambience samples.
-- [ ] Copy and verify original footage on Windows.
-- [ ] Build a 30–60 second Resolve timeline.
-- [ ] Export and review the final video.
+* [ ] Confirm card markings and run a test recording.
+* [ ] Configure 1080p / 25 fps / Normal / RockSteady.
+* [ ] Record all six shot types.
+* [ ] Capture speech and ambience samples.
+* [ ] Copy and verify original footage on Windows.
+* [ ] Build a 30–60 second Resolve timeline.
+* [ ] Export and review the final video.
 
 ## Next lessons
 
@@ -190,8 +196,6 @@ For your GTX 1650 4 GB and 16 GB RAM, use Timeline Proxy Resolution at Half or Q
 
 ## Official references
 
-- [DJI Osmo Action 4 specifications and recommended microSD cards](https://www.dji.com/osmo-action-4/specs)
-- [DJI Osmo Action 4 support](https://www.dji.com/support/product/osmo-action-4)
-- [Blackmagic Design DaVinci Resolve training](https://www.blackmagicdesign.com/products/davinciresolve/training)
-
-> All diagrams on this page are original educational SVG illustrations stored in the repository's `docs/assets/` directory. They are not screenshots of the camera interface or photographs from the earlier chat previews.
+* [DJI Osmo Action 4 specifications and recommended microSD cards](https://www.dji.com/osmo-action-4/specs)
+* [DJI Osmo Action 4 support](https://www.dji.com/support/product/osmo-action-4)
+* [Blackmagic Design DaVinci Resolve training](https://www.blackmagicdesign.com/products/davinciresolve/training)
