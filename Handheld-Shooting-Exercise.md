@@ -30,6 +30,9 @@ Record each shot for roughly 8–12 seconds. These are practice lengths, not man
 | 5. Point of view | A view from your natural eye/chest position | Places the viewer in the scene |
 | 6. Closing | A final wide or meaningful detail | Gives the sequence an ending |
 
+![DJI Lifestyle Inspiration](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-lifestyle.jpg)
+*Official DJI lifestyle inspiration image — not a literal example of each of the six shots.*
+
 ![Six-shot practice sequence](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/first-video-shot-sequence.svg)
 
 ## Practice plan
