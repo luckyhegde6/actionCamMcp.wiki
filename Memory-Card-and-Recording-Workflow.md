@@ -4,6 +4,8 @@
 
 You have a **SanDisk Extreme 128 GB microSD card marked V30**.
 
+![SanDisk Extreme 128 GB microSD Card](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/sandisk-extreme-128gb.png)
+
 DJI says the Osmo Action 4 requires a UHS-I Speed Class 3 (U3) card and lists supported microSD capacity up to 512 GB. DJI's current recommended-card list names a SanDisk Extreme PRO 32 GB model, plus selected Kingston and Lexar models. It does **not** explicitly name your exact SanDisk Extreme 128 GB SKU.
 
 ### What that means
@@ -21,7 +23,7 @@ Official source: [DJI Osmo Action 4 specifications](https://www.dji.com/osmo-act
 2. Confirm the card is genuine and check its printed model number and U3/V30 markings.
 3. Insert the card with the camera powered off.
 4. Power on and check that the camera recognizes the card and reports available capacity.
-5. If the card is new or you are ready to erase it, format it **in the camera**. Formatting erases its contents.
+5. If the card is new or you are ready to erase it, format it **in the camera**.
 6. Record a 10-minute continuous test at your intended settings.
 7. Stop recording, play the clip on the camera, and check that there are no recording errors.
 8. Copy the clip to your computer and play the copied file from beginning to end.
@@ -62,13 +64,13 @@ On Windows, H2testw can test the card's actual writable capacity. This is option
 ## Suggested Windows folder layout
 
 ```text
-D:\IlluMen_Video_Lab\2026-11-19_Learning_01\
+D:\IlluMen\_Video\_Lab\2026-11-19\_Learning\_01\
 ├── 01_Original_Camera_Files\
 ├── 02_Audio\
 ├── 03_DaVinci_Project\
 ├── 04_Proxy\
 ├── 05_Thumbnails\
-└── 06_Exports\
+└── 06_Exports
 ```
 
 Change the date and project name for each shoot. Keep LUTs in a separate library folder rather than mixing them with camera originals.
