@@ -18,8 +18,9 @@ Welcome to the **IlluMen_Dev Video Production Lab**. This guide takes you from p
 | Lighting environment | India, 50 Hz mains |
 
 ## Learning path
+
 1. [Memory Card and Recording Workflow](Memory-Card-and-Recording-Workflow)
-2. [DJI Action 4 Camera Configuration](DJI-Action-4-Camera-Configuration)
+2. [DJI Action 4 Camera Configuration](DJI-4-Camera-Configuration)
 3. [Handheld Shooting Exercise](Handheld-Shooting-Exercise)
 4. [DaVinci Resolve First Project](DaVinci-Resolve-First-Project)
 5. [Troubleshooting and Next Steps](Troubleshooting-and-Next-Steps)
@@ -31,6 +32,23 @@ Prepare → Configure → Record short clips → Review → Copy and verify → 
 ![DJI Osmo Action 4 Product Photo](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-product.jpg)
 
 ![First video shot sequence](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/first-video-shot-sequence.svg)
+
+## Your first six-shot mini-story
+
+A six-shot sequence tells a complete micro-story using six distinct camera perspectives. Practice each shot type individually, then chain them together in order.
+
+| Sequence Label | Description | Practice Guidance |
+|---|---|---|
+| Establishing | Wide view that sets the scene and shows where the action takes place. | Hold the camera steady, include recognizable landmarks or environmental context, allow 3–5 seconds of hold time. |
+| Detail | Close-up on an object, texture, or small element within the scene. | Move in closer, focus on the subject, ensure sharp focus on the detail, hold for 2–3 seconds. |
+| Movement | Shot that shows motion — the subject moving through the frame or the camera tracking along. | Keep the subject in frame during motion, use smooth handheld movement or a simple pan/tilt, capture at least 3 seconds. |
+| Action | A dynamic shot capturing the main event or activity. | Anticipate the moment, use continuous recording if possible, frame the action so it is clearly readable. |
+| Point of view | A shot from the subject's perspective or an eye-level angle that places the viewer inside the scene. | Position the camera as if it were the eyes of the character or subject, keep movement natural and believable. |
+| Closing | A final shot that provides resolution or a clean end to the sequence. | Return to a wider or more stable framing similar to the establishing shot, hold briefly before cutting. |
+
+![Six-shot mini-story visual](/mnt/data/17951238155117934650856671253719.jpg)
+
+> **Tip:** Shoot all six shots in a single continuous recording pass, then split them in post. This makes it easier to maintain consistent lighting and exposure across the sequence.
 
 ## Important beginner rules
 
