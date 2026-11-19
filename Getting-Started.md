@@ -47,7 +47,7 @@ A six-shot sequence tells a complete micro-story using six distinct camera persp
 | Point of view | A shot from the subject's perspective or an eye-level angle that places the viewer inside the scene. | Position the camera as if it were the eyes of the character or subject, keep movement natural and believable. |
 | Closing | A final shot that provides resolution or a clean end to the sequence. | Return to a wider or more stable framing similar to the establishing shot, hold briefly before cutting. |
 
-![Six-shot mini-story visual](/mnt/data/17951238155117934650856671253719.jpg)
+The six-shot illustration is supplied as a separate project asset and will be embedded after it is uploaded to the Wiki.
 
 > **Tip:** Shoot all six shots in a single continuous recording pass, then split them in post. This makes it easier to maintain consistent lighting and exposure across the sequence.
 
