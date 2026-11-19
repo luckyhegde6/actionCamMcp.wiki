@@ -5,7 +5,7 @@ This is a deliberately simple starting profile for mixed indoor/outdoor handheld
 ## Starter profile
 
 | Setting | Starting value | Why |
-|---|---|---|
+| --- | --- | --- |
 | Mode | Video / Standard video | Normal everyday recording |
 | Aspect ratio | 16:9 | Matches a standard 1080p YouTube timeline |
 | Resolution | 1080p | Lower editing load on your GTX 1650 |
@@ -19,6 +19,19 @@ This is a deliberately simple starting profile for mixed indoor/outdoor handheld
 
 Some controls are mode-dependent. Use the closest matching option displayed by your current firmware; do not assume every setting is available in every resolution or frame-rate combination.
 
+![DJI Action 4 Product](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-product.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+### Resolution and Frame Rate
+
+![DJI Action 4 Resolution and FPS Screen](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-resolution-fps-screen.jpg)
+*Illustrative reference — camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+### PRO Mode
+
+![DJI Action 4 PRO Mode Screen](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-pro-mode-screen.jpg)
+*Illustrative reference — camera UI screenshots may vary by firmware; do not present as official DJI.*
+
 ## India and 50 Hz lighting
 
 Mains-powered lights in India commonly operate at 50 Hz. Starting at **25 fps** is a practical way to reduce flicker risk under many indoor lights.
@@ -26,6 +39,7 @@ Mains-powered lights in India commonly operate at 50 Hz. Starting at **25 fps** 
 For the beginner profile, leave shutter on Auto. Later, after you understand exposure, test manual shutter at approximately **1/50 second** for 25 fps footage. This follows the 180-degree-shutter guideline and often gives natural motion blur. It is not a universal anti-flicker guarantee: LED drivers and dimmers can behave differently, so always test the actual lighting.
 
 If you see flicker:
+
 1. Record a short test under the exact lights.
 2. Try a different shutter speed or frame rate supported by the camera.
 3. Review the recorded file on a larger display.
@@ -35,16 +49,13 @@ If you see flicker:
 
 Exposure is how bright or dark the recorded image appears.
 
-- **Shutter speed:** how long each frame is exposed. Faster shutter freezes motion but can look staccato; slower shutter adds motion blur.
-- **ISO:** how strongly the camera amplifies the sensor signal. Higher ISO can brighten an image but usually adds visible noise.
-- **EV compensation:** tells automatic exposure to make the image brighter or darker than its neutral calculation.
-- **White balance (WB):** controls the colour temperature so whites do not look too blue or too orange.
+* **Shutter speed:** how long each frame is exposed. Faster shutter freezes motion but can look staccato; slower shutter adds motion blur.
+* **ISO:** how strongly the camera amplifies the sensor signal. Higher ISO can brighten an image but usually adds visible noise.
+* **EV compensation:** tells automatic exposure to make the image brighter or darker than its neutral calculation.
+* **White balance (WB):** controls the colour temperature so whites do not look too blue or too orange.
 
-![Illustration of the exposure controls](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/exposure-basics.svg)
-
-![DJI Action 4 Camera Feature](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-camera-feature.jpg)
-
-![DJI Action 4 Camera Feature Detail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-camera-feature-detail.jpg)
+![DJI Action 4 Exposure and White Balance Screen](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-exposure-wb-screen.jpg)
+*Illustrative reference — camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Keep Auto exposure, EV 0, and Auto WB for your first practice session. Change one variable at a time when you begin experimenting.
 
@@ -52,10 +63,16 @@ Keep Auto exposure, EV 0, and Auto WB for your first practice session. Change on
 
 DJI lists RockSteady 3.0, RockSteady 3.0+, HorizonBalancing, and HorizonSteady for the Action 4. Availability depends on recording mode, resolution, and frame rate.
 
-- **RockSteady 3.0:** a good general starting point for handheld movement.
-- **RockSteady 3.0+:** stronger stabilization processing; compare the crop and detail against standard RockSteady.
-- **HorizonBalancing:** helps keep the horizon level within its supported range.
-- **HorizonSteady:** locks the horizon through a wider range of rotation, but is more restrictive in mode/resolution availability and can crop the image more.
+* **RockSteady 3.0:** a good general starting point for handheld movement.
+* **RockSteady 3.0+:** stronger stabilization processing; compare the crop and detail against standard RockSteady.
+* **HorizonBalancing:** helps keep the horizon level within its supported range.
+* **HorizonSteady:** locks the horizon through a wider range of rotation, but is more restrictive in mode/resolution availability and can crop the image more.
+
+![DJI Camera Feature](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-camera-feature.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
+
+![DJI Camera Feature Detail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-camera-feature-detail.jpg)
+*Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 For the first exercise, use RockSteady 3.0. Do not enable the strongest horizon mode for every shot: stabilization uses image cropping and may remove useful edge detail.
 
@@ -76,14 +93,13 @@ Normal colour is the right learning choice now. It is easier to view and edit wi
 If your camera firmware offers custom presets, you can save the everyday profile after testing it. Menu names and preset-save paths can change; follow the current DJI on-camera labels rather than relying on an assumed menu path.
 
 Before every shoot, record a short test and confirm:
-- The frame rate and resolution are correct.
-- The image is not unintentionally overexposed.
-- The horizon is reasonably level.
-- The microphone captures usable sound.
-- The card records without errors.
+
+* The frame rate and resolution are correct.
+* The image is not unintentionally overexposed.
+* The horizon is reasonably level.
+* The microphone captures usable sound.
+* The card records without errors.
 
 ## Official reference
 
 [DJI Osmo Action 4 specifications — recording modes and stabilization availability](https://www.dji.com/osmo-action-4/specs)
-
-If save fails or login is required, stop and report the exact blocker.
