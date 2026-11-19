@@ -24,6 +24,7 @@ Welcome to the **IlluMen_Dev Video Production Lab**. This guide takes you from p
 3. [Handheld Shooting Exercise](Handheld-Shooting-Exercise)
 4. [DaVinci Resolve First Project](DaVinci-Resolve-First-Project)
 5. [Troubleshooting and Next Steps](Troubleshooting-and-Next-Steps)
+6. [DaVinci Resolve — Beginner Setup and Basics](DaVinci-Resolve)
 
 ## First-video workflow
 
