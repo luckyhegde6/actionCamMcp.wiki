@@ -1,6 +1,6 @@
 # Getting Started — DJI Action 4 to DaVinci Resolve
 
-Welcome to the IlluMen_Dev Video Production Lab. This guide takes you from preparing your microSD card to recording a short sequence and importing it into DaVinci Resolve.
+Welcome to the **IlluMen_Dev Video Production Lab**. This guide takes you from preparing your microSD card to recording a short sequence and importing it into DaVinci Resolve.
 
 ## Your starting setup
 
@@ -18,7 +18,6 @@ Welcome to the IlluMen_Dev Video Production Lab. This guide takes you from prepa
 | Lighting environment | India, 50 Hz mains |
 
 ## Learning path
-
 1. [Memory Card and Recording Workflow](Memory-Card-and-Recording-Workflow)
 2. [DJI Action 4 Camera Configuration](DJI-Action-4-Camera-Configuration)
 3. [Handheld Shooting Exercise](Handheld-Shooting-Exercise)
@@ -28,6 +27,8 @@ Welcome to the IlluMen_Dev Video Production Lab. This guide takes you from prepa
 ## First-video workflow
 
 Prepare → Configure → Record short clips → Review → Copy and verify → Edit → Export → Review.
+
+![DJI Osmo Action 4 Product Photo](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-product.jpg)
 
 ![First video shot sequence](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/first-video-shot-sequence.svg)
 
