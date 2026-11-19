@@ -42,6 +42,10 @@ Exposure is how bright or dark the recorded image appears.
 
 ![Illustration of the exposure controls](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/exposure-basics.svg)
 
+![DJI Action 4 Camera Feature](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-camera-feature.jpg)
+
+![DJI Action 4 Camera Feature Detail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-camera-feature-detail.jpg)
+
 Keep Auto exposure, EV 0, and Auto WB for your first practice session. Change one variable at a time when you begin experimenting.
 
 ## Stabilization choices
