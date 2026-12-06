@@ -8,10 +8,14 @@ Welcome to the **IlluMen_Dev Video Production Lab** companion documentation. Thi
 3. [DJI Action 4 Camera Configuration](DJI-Action-4-Camera-Configuration)
 4. [Handheld Shooting Exercise](Handheld-Shooting-Exercise)
 5. [DaVinci Resolve First Project](DaVinci-Resolve-First-Project)
-6. [Troubleshooting and Next Steps](Troubleshooting-and-Next-Steps)
-7. [DaVinci Resolve Skill Guide](DaVinci-Resolve-Skill-Guide)
-8. [MCP Configuration and Tools](MCP-Configuration-and-Tools)
-9. [User Guide (Desktop UI & YouTube)](User-Guide)
+6. [Phase 1.2 — Exposure](Phase-1.2-Exposure)
+7. [Phase 1.3 — Frame Rates and Slow Motion](Phase-1.3-Frame-Rates-and-Slow-Motion)
+8. [Phase 1.4 — Colour Profiles, CST, and Rec.709](Phase-1.4-Colour-Profiles-CST-and-Rec.709)
+9. [Phase 1.5 — Media Workflow and Resolve Performance](Phase-1.5-Media-Workflow-and-Resolve-Performance)
+10. [Troubleshooting and Next Steps](Troubleshooting-and-Next-Steps)
+11. [DaVinci Resolve Skill Guide](DaVinci-Resolve-Skill-Guide)
+12. [MCP Configuration and Tools](MCP-Configuration-and-Tools)
+13. [User Guide (Desktop UI & YouTube)](User-Guide)
 
 ## Your Starting Setup
 
