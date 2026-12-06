@@ -18,3 +18,4 @@
 - [DaVinci Resolve Skill Guide](DaVinci-Resolve-Skill-Guide)
 - [MCP Configuration and Tools](MCP-Configuration-and-Tools)
 - [User Guide (Desktop UI & YouTube)](User-Guide)
+- [YouTube Studio Upload & Viral Guide](YouTube-Studio-Upload-and-Viral-Guide)

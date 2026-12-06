@@ -16,6 +16,7 @@ Welcome to the **IlluMen_Dev Video Production Lab** companion documentation. Thi
 11. [DaVinci Resolve Skill Guide](DaVinci-Resolve-Skill-Guide)
 12. [MCP Configuration and Tools](MCP-Configuration-and-Tools)
 13. [User Guide (Desktop UI & YouTube)](User-Guide)
+14. [YouTube Studio Upload and Viral Guide](YouTube-Studio-Upload-and-Viral-Guide)
 
 ## Your Starting Setup
 
