@@ -17,7 +17,7 @@ Welcome to Phase 1 of the IlluMen_Dev Video Production Lab. This phase teaches r
 
 ## 1. Beginner camera configuration
 
-![DJI Action 4 Product](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-product.jpg)
+![DJI Action 4 Product](images/dji-action-4-product.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Start with this everyday profile for mixed indoor/outdoor handheld recording:
@@ -44,10 +44,10 @@ India commonly uses 50 Hz mains power. 25 fps is a practical starting frame rate
 
 ## 2. Colour profile — Normal vs D-Log M
 
-![DJI Action 4 Resolution and FPS Screen](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-resolution-fps-screen.jpg)
+![DJI Action 4 Resolution and FPS Screen](images/dji-action-4-resolution-fps-screen.jpg)
 *Illustrative reference — camera UI screenshots may vary by firmware; do not present as official DJI.*
 
-![DJI Action 4 PRO Mode Screen](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-pro-mode-screen.jpg)
+![DJI Action 4 PRO Mode Screen](images/dji-action-4-pro-mode-screen.jpg)
 *Illustrative reference — camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 * **Normal:** ready-to-view colour and contrast; best for learning and simple editing.
@@ -58,13 +58,13 @@ We will move to D-Log M only after you understand exposure, white balance, scope
 
 ## 3. Stabilization
 
-![DJI Action 4 Exposure and White Balance Screen](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-exposure-wb-screen.jpg)
+![DJI Action 4 Exposure and White Balance Screen](images/dji-action-4-exposure-wb-screen.jpg)
 *Illustrative reference — camera UI screenshots may vary by firmware; do not present as official DJI.*
 
-![DJI Camera Feature](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-camera-feature.jpg)
+![DJI Camera Feature](images/dji-camera-feature.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
-![DJI Camera Feature Detail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-camera-feature-detail.jpg)
+![DJI Camera Feature Detail](images/dji-camera-feature-detail.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 * **RockSteady 3.0:** use as the everyday handheld baseline.
@@ -121,42 +121,42 @@ Create a 30–60 second video called **A Day Through My Lens**. Capture each sho
 
 ### Shot 1 — Establishing
 
-![Shot 01 — Establishing](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-01-establishing.jpg)
+![Shot 01 — Establishing](images/shot-01-establishing.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Record a wide, static view that tells the viewer where the scene takes place. Keep the horizon level.
 
 ### Shot 2 — Detail
 
-![Shot 02 — Detail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-02-detail.jpg)
+![Shot 02 — Detail](images/shot-02-detail.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Record a plant, object, tool, or texture. The Action 4 has a minimum focus distance; keep the subject far enough away for it to remain sharp (approximately 0.4 m).
 
 ### Shot 3 — Movement
 
-![Shot 03 — Walking Movement](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-03-walking-movement.jpg)
+![Shot 03 — Walking Movement](images/shot-03-walking-movement.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Make one slow pan or deliberate camera move. Take several seconds, and avoid quick wrist turns.
 
 ### Shot 4 — Action
 
-![Shot 04 — Electronics Activity](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-04-electronics-activity.jpg)
+![Shot 04 — Electronics Activity](images/shot-04-electronics-activity.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Show an activity: hands working on a computer, assembling something, preparing food, or another simple task.
 
 ### Shot 5 — Point of view
 
-![Shot 05 — POV Trail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-05-pov-trail.jpg)
+![Shot 05 — POV Trail](images/shot-05-pov-trail.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Show what you see from a natural eye-level or chest-level perspective. Keep the camera movement controlled.
 
 ### Shot 6 — Closing
 
-![Shot 06 — Closing Sunset](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-06-closing-sunset.jpg)
+![Shot 06 — Closing Sunset](images/shot-06-closing-sunset.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 Finish with a calm wide shot or meaningful detail. Hold it still for a few seconds.

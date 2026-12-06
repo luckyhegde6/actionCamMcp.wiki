@@ -27,8 +27,13 @@ Welcome to the **IlluMen_Dev Video Production Lab**. This guide takes you from p
 ## First-video workflow
 Prepare → Configure → Record short clips → Review → Copy and verify → Edit → Export → Review.
 
-![DJI Osmo Action 4 Product Photo](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-product.jpg)
-![First video shot sequence](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/first-video-shot-sequence.svg)
+![DJI Osmo Action 4 Product Photo](images/dji-action-4-product.jpg)
+![Shot 1 Establishing](images/shot-01-establishing.jpg)
+![Shot 2 Detail](images/shot-02-detail.jpg)
+![Shot 3 Walking Movement](images/shot-03-walking-movement.jpg)
+![Shot 4 Electronics Activity](images/shot-04-electronics-activity.jpg)
+![Shot 5 POV Trail](images/shot-05-pov-trail.jpg)
+![Shot 6 Closing Sunset](images/shot-06-closing-sunset.jpg)
 
 ## Your first six-shot mini-story
 Illustration: the supplied six-shot diagram is pending upload to the Wiki; the shot sequence and exercise below are available now.

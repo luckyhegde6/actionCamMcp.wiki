@@ -9,6 +9,9 @@ Welcome to the **IlluMen_Dev Video Production Lab** companion documentation. Thi
 4. [Handheld Shooting Exercise](Handheld-Shooting-Exercise)
 5. [DaVinci Resolve First Project](DaVinci-Resolve-First-Project)
 6. [Troubleshooting and Next Steps](Troubleshooting-and-Next-Steps)
+7. [DaVinci Resolve Skill Guide](DaVinci-Resolve-Skill-Guide)
+8. [MCP Configuration and Tools](MCP-Configuration-and-Tools)
+9. [User Guide (Desktop UI & YouTube)](User-Guide)
 
 ## Your Starting Setup
 
@@ -29,9 +32,14 @@ Welcome to the **IlluMen_Dev Video Production Lab** companion documentation. Thi
 
 Prepare → Configure → Record short clips → Review → Copy and verify → Edit → Export → Review.
 
-![DJI Osmo Action 4 Product Photo](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-4-product.jpg)
+![DJI Osmo Action 4 Product Photo](images/dji-action-4-product.jpg)
 
-![First video shot sequence](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/first-video-shot-sequence.svg)
+![Shot 1 Establishing](images/shot-01-establishing.jpg)
+![Shot 2 Detail](images/shot-02-detail.jpg)
+![Shot 3 Walking Movement](images/shot-03-walking-movement.jpg)
+![Shot 4 Electronics Activity](images/shot-04-electronics-activity.jpg)
+![Shot 5 POV Trail](images/shot-05-pov-trail.jpg)
+![Shot 6 Closing Sunset](images/shot-06-closing-sunset.jpg)
 
 ## Important beginner rules
 - Start with 1080p/25 fps and Normal colour. Learn exposure and composition before moving to D-Log M.

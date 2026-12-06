@@ -40,7 +40,7 @@ Exposure is how bright or dark the recorded image appears.
 - **EV compensation:** tells automatic exposure to make the image brighter or darker than its neutral calculation.
 - **White balance (WB):** controls the colour temperature so whites do not look too blue or too orange.
 
-![Illustration of the exposure controls](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/main/docs/assets/exposure-basics.svg)
+![Exposure and White Balance Screen](images/dji-action-4-exposure-wb-screen.jpg)
 
 Keep Auto exposure, EV 0, and Auto WB for your first practice session. Change one variable at a time when you begin experimenting.
 

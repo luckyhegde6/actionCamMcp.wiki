@@ -30,37 +30,37 @@ Record each shot for roughly 8–12 seconds. These are practice lengths, not man
 | 5. Point of view | A view from your natural eye/chest position | Places the viewer in the scene |
 | 6. Closing | A final wide or meaningful detail | Gives the sequence an ending |
 
-![DJI Lifestyle Inspiration](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/dji-action-lifestyle.jpg)
+![DJI Lifestyle Inspiration](images/dji-action-lifestyle.jpg)
 *Illustrative reference — not a literal example of each of the six shots.*
 
 ### Shot 1 — Establishing
 
-![Shot 01 — Establishing](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-01-establishing.jpg)
+![Shot 01 — Establishing](images/shot-01-establishing.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 ### Shot 2 — Detail
 
-![Shot 02 — Detail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-02-detail.jpg)
+![Shot 02 — Detail](images/shot-02-detail.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 ### Shot 3 — Walking / Movement
 
-![Shot 03 — Walking Movement](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-03-walking-movement.jpg)
+![Shot 03 — Walking Movement](images/shot-03-walking-movement.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 ### Shot 4 — Electronics / Activity
 
-![Shot 04 — Electronics Activity](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-04-electronics-activity.jpg)
+![Shot 04 — Electronics Activity](images/shot-04-electronics-activity.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 ### Shot 5 — POV / Trail
 
-![Shot 05 — POV Trail](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-05-pov-trail.jpg)
+![Shot 05 — POV Trail](images/shot-05-pov-trail.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 ### Shot 6 — Closing / Sunset
 
-![Shot 06 — Closing Sunset](https://raw.githubusercontent.com/luckyhegde6/actionCamMcp/docs/phase-1-visual-learning-wiki/docs/assets/shot-06-closing-sunset.jpg)
+![Shot 06 — Closing Sunset](images/shot-06-closing-sunset.jpg)
 *Illustrative reference photo. Camera UI screenshots may vary by firmware; do not present as official DJI.*
 
 ## Practice plan
